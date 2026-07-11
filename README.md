@@ -87,16 +87,3 @@ The analysis is supported by multiple visualizations:
 
 These insights help businesses optimize product listings, refine pricing strategies, and improve customer experience on e-commerce platforms like Amazon.
 
-
-## 🚀 How to Run
-
-```bash
-# Clone the repository
-git clone https://github.com/Chandra-kanth-J/Amazon_Analysis.git
-
-# Install dependencies
-pip install -r requirements.txt
-
-# Run the notebook
-jupyter notebook Amazon_EDA_Project.ipynb
-
